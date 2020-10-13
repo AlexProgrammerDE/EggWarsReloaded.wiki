@@ -1,0 +1,1 @@
+There are a few thinks you need to do to setup the plugin properly:
