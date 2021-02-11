@@ -45,8 +45,10 @@ You can leave the waiting lobby with: `/egg kick yourname`
 
 ## Setup joining sign
 We support joining games through signs! All you have to do is write `[EggWars]` at the top line and the arena name in the second line! Like this:
-![](https://raw.githubusercontent.com/AlexProgrammerDE/EggWarsReloaded/master/images/sign.png)
+
+![](https://raw.githubusercontent.com/AlexProgrammerDE/EggWarsReloaded/0b1aba8d64d7a1061ca5fa75ee962aba88194b4f/images/sign.png)
 
 ## Support
 Got any questions or bugs? Please join my support discord:
+
 [![](https://discord.com/api/guilds/739784741124833301/widget.png?style=banner2)](https://discord.gg/CDrcxzH)
