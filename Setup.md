@@ -18,13 +18,17 @@ You should get teleported to a world like this:
 <img src="https://github.com/AlexProgrammerDE/EggWarsReloaded/raw/master/images/void.png" width="400" height="200">
 
 ## Build arena
-So you have now everything ready to start building. I took now a schematic from Planet Minecraft. Here is a link to the schematic: [Click here!](https://www.planetminecraft.com/project/free-download-bedwars-eggwars-high-tech/)
+So you have now everything ready to start building. I took a prebuilt map from Planet Minecraft. Here is a link to the schematic: [Click here!](https://www.planetminecraft.com/project/western-eggwars-map/)
 
-If you want to use schematics (prebuilt arenas inside of files) too here is a link to how to use them: [Click here!](https://www.minecraft-schematics.com/worldedit/tutorial/)
+You just drag and drop those with the root folder and make an arena with the same name as the folder.
+
+If you want to use schematics (prebuilt arenas inside of files) here is a link to how to use them: [Click here!](https://www.minecraft-schematics.com/worldedit/tutorial/)
 
 I got my arena at least done. Here it is:
 
 <img src="https://github.com/AlexProgrammerDE/EggWarsReloaded/raw/master/images/arena.png" width="400" height="200">
+
+**WARNING:** You need to click the crafting table in the main menu once to save your creation! Maps are not going to get saved and might reset!
 
 You have your arena ready now? Time to go to the next step!
 
