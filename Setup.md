@@ -33,7 +33,7 @@ Do now what the message told you at the start. Run `/egg edit arenaname`. You sh
 
 ![](https://github.com/AlexProgrammerDE/EggWarsReloaded/raw/master/images/menu.png)
 
-It is mostly self explaining, but if you need help to understand everything check the explanation page out: [Click here!]()
+It is mostly self explaining, but if you need help to understand everything check the explanation page out: [Click here!](https://github.com/AlexProgrammerDE/EggWarsReloaded/wiki/Menu-Buttons)
 
 ## Register arena
 Got every data finished and set? All teams are registered too? Great! Click the bottom left ender crystal in the main editing menu and if you have everything correct it should do the trick. :D When leaving the menu you should now be able to join your arena and test it with `/egg join arenaname`
