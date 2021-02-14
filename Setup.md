@@ -52,6 +52,10 @@ We support joining games through signs! All you have to do is write `[EggWars]` 
 
 ![](https://raw.githubusercontent.com/AlexProgrammerDE/EggWarsReloaded/0b1aba8d64d7a1061ca5fa75ee962aba88194b4f/images/sign.png)
 
+You got it done? Great! It should look similar to this:
+
+<img src="https://github.com/AlexProgrammerDE/EggWarsReloaded/raw/master/images/done.png" width="400" height="200">
+
 ## Support
 Got any questions or bugs? Please join my support discord:
 
